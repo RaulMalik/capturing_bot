@@ -1,0 +1,6 @@
+path: /Users/doflame/golfbot/ml/dataset
+train: train.txt
+val: val.txt
+names:
+  0: white
+  1: orange

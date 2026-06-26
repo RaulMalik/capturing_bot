@@ -1,0 +1,60 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+env/
+.venv/
+
+# Backups & scratch
+*.bak
+*.bak.py
+*_backup_*
+*.tar.gz
+
+# Old / unused reference code
+legacy/
+
+# Large media & debug image dumps
+*.mp4
+*.mov
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.npy
+
+# Run/debug output directories
+*_frames/
+capture_dbg/
+capture_frames/
+run_frames/
+deliver_frames/
+
+# ML datasets & training runs (kept: model weights + code; not the data)
+ml/*/
+*.onnx
+ml/robot_*.pt
+ml/cage_*.pt
+
+# Dev/handoff notes (superseded by README.md)
+STATUS.md
+STARTUP.md
+COMPETITION_DAY.md
+RETRAIN_HOME.md
+course_length_details.md
+manuscript.md
+bc_map.json
+
+# Submission deliverables kept in their own folders
+endeligrapport/
+video/
+submission4/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+
+# stray redirect-output file
+/-

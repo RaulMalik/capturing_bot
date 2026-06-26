@@ -1,0 +1,7 @@
+path: /Users/doflame/golfbot/ml/robot_bluecage
+train: train.txt
+val: val.txt
+kpt_shape: [2, 3]
+flip_idx: [0, 1]
+names:
+  0: robot
